@@ -2,12 +2,14 @@
   "defaultProvider": "spark-qwen",
   "defaultModel": "Qwen3.8-Flash-Next",
   "lastChangelogVersion": "1.4.0",
+  "skills": ["skills", "skills-private"],
   "packages": [
     "npm:@juicesharp/rpiv-web-tools",
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@gotgenes/pi-permission-system",
     "npm:@janvitos/pi-plan-build",
     "npm:@zosmaai/pi-llm-wiki",
+    "npm:pi-open-artifacts",
     "../../.local/share/uv/tools/graphifyy/lib/python3.11/site-packages/graphify/pi"
   ]
 }
