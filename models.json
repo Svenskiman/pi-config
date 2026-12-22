@@ -1,21 +1,36 @@
 {
   "providers": {
-    "spark-deepseek": {
+    "spark-8000": {
       "baseUrl": "http://keats:8000/v1",
       "api": "openai-completions",
       "apiKey": "none",
       "models": [
         { "id": "deepseek-v4-flash-0731", "name": "DeepSeek V4 Flash 2026-07-31", "contextWindow": 384000, "input": ["text"] },
-        { "id": "qwen3.8-27b-sglang", "name": "Qwen3.8 27B (SGLang)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] },
         { "id": "qwen", "name": "Qwen3.5 122B (heretic)", "contextWindow": 262144, "reasoning": true, "input": ["text"] }
       ]
     },
-    "spark-qwen": {
+    "spark-8888": {
       "baseUrl": "http://keats:8888/v1",
       "api": "openai-completions",
       "apiKey": "none",
       "models": [
-        { "id": "Qwen3.8-Flash-Next", "name": "Qwen3.8 Flash Next (Ablit)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] }
+        { "id": "qwen3.8-27b-sglang", "name": "Qwen3.8 27B (SGLang)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] },
+        { "id": "Qwen3.8-Flash-Next", "name": "Qwen3.8 Flash Next (Ablit)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] },
+        {
+          "id": "DeepSeek-V4.1-Flash-1214",
+          "name": "DeepSeek V4.1 Flash 2026-12-14",
+          "reasoning": true,
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "thinkingLevelMap": {
+            "off": "none",
+            "minimal": "low",
+            "low": "medium",
+            "medium": "high",
+            "high": "max"
+          },
+          "input": ["text", "image"]
+        }
       ]
     }
   }

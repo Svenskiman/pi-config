@@ -1,6 +1,9 @@
 {
-  "defaultProvider": "spark-qwen",
-  "defaultModel": "Qwen3.8-Flash-Next",
+  "defaultProvider": "spark-8888",
+  "defaultModel": "DeepSeek-V4.1-Flash-1214",
+  "modelThinkingLevels": {
+    "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
+  },
   "lastChangelogVersion": "1.4.0",
   "skills": [
     "skills",
