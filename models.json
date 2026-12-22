@@ -5,7 +5,9 @@
       "api": "openai-completions",
       "apiKey": "none",
       "models": [
-        { "id": "deepseek-v4-flash-0731", "contextWindow": 384000, "input": ["text"] }
+        { "id": "deepseek-v4-flash-0731", "name": "DeepSeek V4 Flash 2026-07-31", "contextWindow": 384000, "input": ["text"] },
+        { "id": "qwen3.8-27b-sglang", "name": "Qwen3.8 27B (SGLang)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] },
+        { "id": "qwen", "name": "Qwen3.5 122B (heretic)", "contextWindow": 262144, "reasoning": true, "input": ["text"] }
       ]
     },
     "spark-qwen": {
@@ -13,7 +15,7 @@
       "api": "openai-completions",
       "apiKey": "none",
       "models": [
-        { "id": "Qwen3.8-Flash-Next", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] }
+        { "id": "Qwen3.8-Flash-Next", "name": "Qwen3.8 Flash Next (Ablit)", "contextWindow": 262144, "reasoning": true, "input": ["text", "image"] }
       ]
     }
   }
