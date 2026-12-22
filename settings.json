@@ -11,5 +11,6 @@
     "npm:@zosmaai/pi-llm-wiki",
     "npm:pi-open-artifacts",
     "../../.local/share/uv/tools/graphifyy/lib/python3.11/site-packages/graphify/pi"
-  ]
+  ],
+  "llm-wiki": { "ambientPersonalVault": false }
 }
