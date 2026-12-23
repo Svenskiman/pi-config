@@ -4,7 +4,7 @@
   "modelThinkingLevels": {
     "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
   },
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.10.0",
   "skills": [
     "skills",
     "skills-private"
@@ -20,5 +20,9 @@
   ],
   "llm-wiki": {
     "ambientPersonalVault": false
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "54.1.0",
+    "{\"source\":\"npm:@zosmaai/pi-llm-wiki\",\"scope\":\"user\"}": "0.13.2"
   }
 }

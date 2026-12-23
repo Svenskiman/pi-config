@@ -4,6 +4,9 @@
 !settings.json
 !AGENTS.md
 !APPEND_SYSTEM.md
+!README.md
+!assets/
+!assets/**
 !extensions/
 !extensions/**
 !skills/
