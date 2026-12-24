@@ -29,7 +29,10 @@
             "medium": "high",
             "high": "max"
           },
-          "input": ["text", "image"]
+          "input": ["text", "image"],
+          "compat": {
+            "supportsMidConvoSystemMessages": true
+          }
         }
       ]
     }
