@@ -46,6 +46,8 @@
       "realpath *": "allow",
       "pgrep *": "allow",
       "git status*": "allow",
+      "git commit*": "allow",
+      "git push*": "deny",
       "git diff*": "allow",
       "git log*": "allow",
       "git show *": "allow",

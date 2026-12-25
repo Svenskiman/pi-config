@@ -19,7 +19,7 @@
     "../../.local/share/uv/tools/graphifyy/lib/python3.11/site-packages/graphify/pi"
   ],
   "llm-wiki": {
-    "ambientPersonalVault": false
+    "ambientPersonalVault": true
   },
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "54.1.0",
