@@ -1,0 +1,5 @@
+{
+  "globalConcurrencyLimit": 2,
+  "maxActiveAsyncRunsPerSession": 1,
+  "defaultSubagentContext": "fresh"
+}
