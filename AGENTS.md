@@ -32,6 +32,7 @@ all project edits and run all commands.
 - Don't read a worktree after it is cleaned up.
 - If a command is denied, never suggest changing permissions. Give me the exact
   command and folder so I can run it myself.
+- Don't set `timeoutMs` when launching a subagent. Use the configured defaults.
 - At most two subagents at once. After launching, end your turn; completion
   wakes you. Don't poll.
 - If a run fails or times out, stop and tell me. Don't do its work yourself
