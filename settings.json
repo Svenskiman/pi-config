@@ -1,5 +1,4 @@
 {
-  "thinkingBudgets": { "low": 4096, "medium": 32768 },
   "defaultProvider": "spark-8888",
   "defaultModel": "DeepSeek-V4.1-Flash-1214",
   "defaultTools": [
@@ -37,11 +36,7 @@
     "defaultInheritGlobalContext": false,
     "agentOverrides": {
       "scout": {
-        "thinking": "low",
-        "toolBudget": {
-          "soft": 30,
-          "hard": 80
-        },
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -60,10 +55,6 @@
       },
       "reviewer": {
         "thinking": "low",
-        "toolBudget": {
-          "soft": 25,
-          "hard": 60
-        },
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],

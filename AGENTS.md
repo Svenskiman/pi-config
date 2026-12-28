@@ -18,6 +18,9 @@ all project edits and run all commands.
   brief naming exact paths and questions. Use two only for separate areas.
 - Give a scout at most three specific questions. Never ask it for line
   numbers.
+- For a broad sweep, look at the top-level layout first, then split it into
+  separate areas that fit that repo. One area per scout, two at a time.
+- Don't re-read what a scout covered. Check at most five files before planning.
 - Changes: one background `worker` with `worktree: true`. Give it the plan
   path, goal, acceptance check, out of scope and whether to commit.
 - Non-trivial changes: one `reviewer`, given the patch path, changed files and
@@ -33,8 +36,15 @@ all project edits and run all commands.
 - Never work around a permission denial. Report it.
 
 ## Wiki
-You own the wiki. Use wiki_recall when past context would help, and wiki_retro
-for lasting insights. Subagents can't access it, so paste in what they need.
+- You own the wiki; subagents can't access it. Paste in what they need.
+- Before launching a scout, use wiki_recall with the repo name and topic, and
+  read any matching page. Only scout what is missing or may have changed.
+- After a scout finishes, save what is reusable with wiki_retro before you
+  plan: how the repo fits together, key files, and problems found. Include the
+  repo path and today's date.
+- Use one page per repo and topic, with the slug `<repo>-<topic>`. To refresh a
+  page, save the full updated version to the same slug, which replaces it.
+- Treat saved problems as leads. Check them again before putting them in a plan.
 
 ## Tools
 If a tool fails, don't work around it silently. Say what failed and ask.

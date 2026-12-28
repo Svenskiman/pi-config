@@ -31,8 +31,7 @@
           },
           "input": ["text", "image"],
           "compat": {
-            "supportsMidConvoSystemMessages": true,
-            "thinkingTokenBudgetField": "thinking_budget"
+            "supportsMidConvoSystemMessages": true
           }
         }
       ]

@@ -3,7 +3,7 @@ name: reviewer
 description: Fresh-context read-only code reviewer for worker diffs, plans, and proposed solutions
 acceptanceRole: read-only
 thinking: low
-timeoutMs: 600000
+timeoutMs: 1200000
 systemPromptMode: replace
 inheritProjectContext: true
 inheritGlobalContext: false
