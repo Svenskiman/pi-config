@@ -22,6 +22,10 @@
           "reasoning": true,
           "contextWindow": 1048576,
           "maxTokens": 131072,
+          "samplingParamsByThinkingLevel": {
+            "low": { "max_completion_tokens": 20000 },
+            "medium": { "max_completion_tokens": 32768 }
+          },
           "thinkingLevelMap": {
             "off": "none",
             "minimal": "low",
