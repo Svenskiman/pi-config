@@ -39,8 +39,8 @@
       "scout": {
         "thinking": "low",
         "toolBudget": {
-          "soft": 15,
-          "hard": 30
+          "soft": 30,
+          "hard": 80
         },
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"

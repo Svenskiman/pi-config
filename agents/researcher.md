@@ -3,6 +3,7 @@ name: researcher
 description: Autonomous web researcher — searches, evaluates, and synthesizes a focused research brief
 tools: read, write, web_search, fetch_content, get_search_content, source_check
 thinking: medium
+timeoutMs: 900000
 systemPromptMode: replace
 inheritProjectContext: true
 inheritGlobalContext: false

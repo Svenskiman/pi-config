@@ -4,6 +4,7 @@ description: Fast read-only codebase recon returning compressed context for hand
 aliases: explorer, code-scout
 acceptanceRole: read-only
 thinking: low
+timeoutMs: 480000
 systemPromptMode: replace
 inheritProjectContext: true
 inheritGlobalContext: false
