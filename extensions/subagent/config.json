@@ -1,5 +1,11 @@
 {
   "globalConcurrencyLimit": 2,
-  "maxActiveAsyncRunsPerSession": 1,
-  "defaultSubagentContext": "fresh"
+  "maxActiveAsyncRunsPerSession": 2,
+  "timeoutMs": 3600000,
+  "forkContext": {
+    "mode": "pruned",
+    "model": "spark-8888/DeepSeek-V4.1-Flash-1214"
+  },
+  "worktreeBaseDir": "~/.pi/worktrees",
+  "worktreeProvider": "native"
 }

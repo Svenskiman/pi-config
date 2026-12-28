@@ -1,9 +1,16 @@
 {
   "defaultProvider": "spark-8888",
   "defaultModel": "DeepSeek-V4.1-Flash-1214",
+  "defaultTools": [
+    "read",
+    "grep",
+    "find",
+    "ls"
+  ],
   "modelThinkingLevels": {
     "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
   },
+  "httpIdleTimeoutMs": 600000,
   "lastChangelogVersion": "1.10.0",
   "skills": [
     "skills",
@@ -23,11 +30,11 @@
     "ambientPersonalVault": true
   },
   "subagents": {
+    "defaultModel": "spark-8888/DeepSeek-V4.1-Flash-1214",
     "defaultThinking": "medium",
     "defaultInheritGlobalContext": false,
     "agentOverrides": {
       "scout": {
-        "tools": ["read", "grep", "find", "ls"],
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -69,6 +76,37 @@
         "inheritSkills": false,
         "inheritGlobalContext": false,
         "defaultContext": "fresh"
+      },
+      "oracle": {
+        "tools": ["read", "grep", "find", "ls"],
+        "thinking": "medium",
+        "extensions": [
+          "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
+        ],
+        "inheritSkills": false,
+        "inheritGlobalContext": false,
+        "defaultContext": "fork"
+      },
+      "delegate": {
+        "disabled": true
+      },
+      "claude-code": {
+        "disabled": true
+      },
+      "claude-code-writer": {
+        "disabled": true
+      },
+      "codex-exec": {
+        "disabled": true
+      },
+      "codex-exec-writer": {
+        "disabled": true
+      },
+      "cursor-agent": {
+        "disabled": true
+      },
+      "cursor-agent-writer": {
+        "disabled": true
       }
     }
   },

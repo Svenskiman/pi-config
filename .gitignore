@@ -9,6 +9,8 @@
 !assets/**
 !extensions/
 !extensions/**
+!agents/
+!agents/**
 !skills/
 !skills/**
 !prompts/
