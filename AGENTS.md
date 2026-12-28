@@ -25,8 +25,13 @@ all project edits and run all commands.
   path, goal, acceptance check, out of scope and whether to commit.
 - Non-trivial changes: one `reviewer`, given the patch path, changed files and
   plan. Skip review for small changes. Never review the same diff twice.
-- To integrate, launch a worker with `worktree: false` to apply the patch and
-  rerun the acceptance check. Don't read a worktree after it is cleaned up.
+- With `worktree: true`, tell the worker to work in its current folder and give
+  it a name for the finished branch. Don't ask it to switch branches.
+- After review, give me the branch name and the exact merge command, including
+  the folder. Don't merge or change my normal folder unless I ask.
+- Don't read a worktree after it is cleaned up.
+- If a command is denied, never suggest changing permissions. Give me the exact
+  command and folder so I can run it myself.
 - At most two subagents at once. After launching, end your turn; completion
   wakes you. Don't poll.
 - If a run fails or times out, stop and tell me. Don't do its work yourself
