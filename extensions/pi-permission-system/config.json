@@ -115,7 +115,12 @@
       "chown -R *": "deny",
       "bash -c *": "deny",
       "sh -c *": "deny",
-      "eval *": "deny"
+      "eval *": "deny",
+      "rm -r*": "deny",
+      "rm -R*": "deny",
+      "rm -fr*": "deny",
+      "git -C * push*": "deny",
+      "git checkout .": "deny"
     },
     "path": {
       "*": "allow",
