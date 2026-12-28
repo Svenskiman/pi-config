@@ -182,7 +182,8 @@
       "~/.pi/agent/plans": "allow",
       "~/.pi/agent/plans/*": "allow",
       "~/.config/nixconf": "allow",
-      "~/.config/nixconf/*": "allow"
+      "~/.config/nixconf/*": "allow",
+      "~/.pi/agent/skills/*/scripts/*": "allow"
     }
   }
 }

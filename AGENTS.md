@@ -82,3 +82,5 @@ Examples:
 - Done means the worker gate/reviewer evidence confirms the requested change is made and checked once with the narrowest test. When it passes, stop.
 - If the same fix fails twice, stop and report what was tried, the error, and your best guess.
 - Final report: what changed and what was checked, in a few lines. Then, only if there are any, "Possible follow-ups:" as a numbered list. Don't do them.
+- Run the `review-permissions` skill once, as the very last step: after the
+  review, any fixes and the final report, with no other subagents running.
