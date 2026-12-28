@@ -67,6 +67,10 @@ If a tool fails, don't work around it silently. Say what failed and ask.
 
 ## Git commits
 - Commit only when the user asks; do not commit unprompted.
+- One commit per purpose, not per file. Keep everything a change needs in the
+  same commit, including its docs and config. Split only unrelated changes.
+- If you fix something from an earlier commit that isn't pushed, amend that
+  commit instead of adding a new one.
 - Commit messages use Conventional Commits: `<type>[optional scope][!]: <description>`.
 - Allowed types: feat, fix, config, chore, docs, style, refactor, perf, test, build, ci, revert.
 - Optional scope names the component: `fix(prometheus): ...`, `config(grafana): ...`.
