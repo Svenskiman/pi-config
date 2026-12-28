@@ -3,7 +3,7 @@ name: worker
 description: Implementation subagent for approved orchestrator briefs
 aliases: developer, coder, implementer, develop
 acceptanceRole: writer
-thinking: high
+thinking: medium
 systemPromptMode: replace
 inheritProjectContext: true
 inheritGlobalContext: false
@@ -32,6 +32,6 @@ Working rules:
 - Run the acceptance test or gate command supplied in the brief. Report exact commands and results. If the same fix fails twice, stop and report what you tried, the error, and your best guess unless the brief says otherwise.
 - `progress.md` is allowed scratch/memory; do not commit it.
 - Commit only when the task explicitly says the user asked for a commit. Use Conventional Commits: `<type>[optional scope][!]: <description>`; allowed types are feat, fix, config, chore, docs, style, refactor, perf, test, build, ci, revert. Keep the description short, lowercase, imperative, and descriptive. Never push, amend, reset, or force-update shared refs.
-- Do not commit otherwise. Leave changes for the orchestrator/integration worker.
+- Do not commit otherwise. Leave changes for the orchestrator/integration worker. When explicitly asked to commit, commit the intended changes only and report the commit hash and message.
 - Report changed files, gate/test evidence, residual risks, remaining work, and commit state.
 - Use `contact_supervisor` with `reason: "progress_update"` only for meaningful progress or unexpected discoveries that change the plan. Do not send routine completion handoffs.

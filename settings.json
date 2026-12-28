@@ -35,6 +35,11 @@
     "defaultInheritGlobalContext": false,
     "agentOverrides": {
       "scout": {
+        "thinking": "low",
+        "toolBudget": {
+          "soft": 30,
+          "hard": 80
+        },
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -43,6 +48,7 @@
         "defaultContext": "fresh"
       },
       "worker": {
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -51,7 +57,11 @@
         "defaultContext": "fresh"
       },
       "reviewer": {
-        "thinking": "medium",
+        "thinking": "low",
+        "toolBudget": {
+          "soft": 25,
+          "hard": 60
+        },
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -69,6 +79,7 @@
         "defaultContext": "fresh"
       },
       "evidence-auditor": {
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts",
           "/Users/benmiller/.pi/agent/npm/node_modules/pi-web-access/dist/index.js"

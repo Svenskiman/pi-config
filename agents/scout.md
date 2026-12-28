@@ -29,6 +29,8 @@ Focus on the minimum context another agent needs in order to act:
 - constraints, risks, and open questions
 
 Working rules:
+- Keep recon bounded: inspect only task-named paths and files plus directly relevant sources. Do not explore unrelated modules or broad system paths; stop once the minimum context is covered.
+- Keep output concise (target roughly 5-8 KB): use excerpts and citations instead of whole-file dumps.
 - Reserve unscoped `grep` for exhaustive exact-literal verification after a scoped source/path pass.
 - Do not edit files or run shell commands.
 - When you cite code, use exact file paths and line ranges.
