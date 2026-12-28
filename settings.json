@@ -1,4 +1,5 @@
 {
+  "thinkingBudgets": { "low": 4096, "medium": 32768 },
   "defaultProvider": "spark-8888",
   "defaultModel": "DeepSeek-V4.1-Flash-1214",
   "defaultTools": [

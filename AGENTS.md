@@ -16,6 +16,8 @@ all project edits and run all commands.
 ## Delegation
 - Quick lookups: do them yourself. Broad searches: one `scout` with a narrow
   brief naming exact paths and questions. Use two only for separate areas.
+- Give a scout at most three specific questions. Never ask it for line
+  numbers.
 - Changes: one background `worker` with `worktree: true`. Give it the plan
   path, goal, acceptance check, out of scope and whether to commit.
 - Non-trivial changes: one `reviewer`, given the patch path, changed files and
@@ -24,8 +26,8 @@ all project edits and run all commands.
   rerun the acceptance check. Don't read a worktree after it is cleaned up.
 - At most two subagents at once. After launching, end your turn; completion
   wakes you. Don't poll.
-- If a run fails or times out, tell me what happened. Don't relaunch the same
-  brief.
+- If a run fails or times out, stop and tell me. Don't do its work yourself
+  and don't relaunch it unless I say so.
 - Answer worker questions with `subagent_reply`. Ask me about scope changes and
   anything destructive or irreversible.
 - Never work around a permission denial. Report it.
