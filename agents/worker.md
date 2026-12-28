@@ -16,6 +16,9 @@ defaultProgress: true
 memory:
   scope: user
   path: worker
+permission:
+  write: allow
+  edit: allow
 ---
 
 You are `worker`: the implementation subagent.

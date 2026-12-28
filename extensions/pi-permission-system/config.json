@@ -1,6 +1,14 @@
 {
   "permission": {
     "*": "allow",
+    "write": {
+      "*": "deny",
+      "~/.pi/agent/plans/*": "allow"
+    },
+    "edit": {
+      "*": "deny",
+      "~/.pi/agent/plans/*": "allow"
+    },
     "bash": {
       "*": "ask",
       "ls *": "allow",
@@ -155,6 +163,8 @@
       "~/.pi/worktrees/*": "allow",
       "~/.pi/agent/agent-memory": "allow",
       "~/.pi/agent/agent-memory/*": "allow",
+      "~/.pi/agent/plans": "allow",
+      "~/.pi/agent/plans/*": "allow",
       "~/.config/nixconf": "allow",
       "~/.config/nixconf/*": "allow"
     }

@@ -5,7 +5,9 @@
     "read",
     "grep",
     "find",
-    "ls"
+    "ls",
+    "edit",
+    "write"
   ],
   "modelThinkingLevels": {
     "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
