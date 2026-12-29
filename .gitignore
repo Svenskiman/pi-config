@@ -15,6 +15,7 @@
 !skills/**
 !prompts/
 !prompts/**
+!claude-bridge.json
 **/.venv/
 **/node_modules/
 .DS_Store
