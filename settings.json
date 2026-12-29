@@ -82,7 +82,12 @@
         "defaultContext": "fresh"
       },
       "oracle": {
-        "tools": ["read", "grep", "find", "ls"],
+        "tools": [
+          "read",
+          "grep",
+          "find",
+          "ls"
+        ],
         "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
@@ -117,5 +122,9 @@
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "54.1.0",
     "{\"source\":\"npm:@zosmaai/pi-llm-wiki\",\"scope\":\"user\"}": "0.13.2"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true
   }
 }
