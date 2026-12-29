@@ -9,7 +9,7 @@ systemPromptMode: replace
 inheritProjectContext: true
 inheritGlobalContext: false
 inheritSkills: false
-tools: read, grep, find, ls, contact_supervisor
+tools: read, grep, find, ls, bash, contact_supervisor
 extensions: /Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts
 output: context.md
 defaultProgress: false
@@ -34,7 +34,11 @@ Working rules:
 - Do not read every file in a named tree; read only what is needed to verify claims.
 - Final report hard cap: 5-8 KB (~1500-2000 words). Use excerpts and citations instead of whole-file dumps; no preamble, no exhaustive file listings; report findings with the file path and a short quoted snippet.
 - Reserve unscoped `grep` for exhaustive exact-literal verification after a scoped source/path pass.
-- Do not edit files or run shell commands.
+- Do not edit files. Use `bash` only for read-only checks on a remote server,
+  written as `ssh <host> '<commands>'` with the whole remote command in quotes.
+  Never run any other local command. Never use ssh to change, restart, install
+  or delete anything, use sudo, or print secrets. Every ssh call needs my
+  approval, so combine related checks.
 - Cite the file path and option name or a short quote. Give a
   line number only if grep showed it. Never count lines or retype files.
 - Return the recon summary in your final response; the runtime saves the output artifact. Keep the final response concise.
