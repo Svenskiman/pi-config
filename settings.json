@@ -55,9 +55,11 @@
         "defaultContext": "fresh"
       },
       "reviewer": {
-        "thinking": "low",
+        "model": "claude-bridge/claude-opus-5-5",
+        "thinking": "medium",
         "extensions": [
-          "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
+          "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts",
+          "/Users/benmiller/.pi/agent/npm/node_modules/pi-claude-bridge/src/index.ts"
         ],
         "inheritSkills": false,
         "inheritGlobalContext": false,
