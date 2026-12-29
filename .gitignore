@@ -9,6 +9,8 @@
 !assets/**
 !extensions/
 !extensions/**
+!agents/
+!agents/**
 !skills/
 !skills/**
 !prompts/
@@ -19,3 +21,4 @@
 **/logs/
 *.jsonl
 **/config.local.json
+**/__pycache__/

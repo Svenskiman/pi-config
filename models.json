@@ -25,7 +25,7 @@
           "thinkingLevelMap": {
             "off": "none",
             "minimal": "low",
-            "low": "medium",
+            "low": "low",
             "medium": "high",
             "high": "max"
           },

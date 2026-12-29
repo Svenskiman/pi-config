@@ -1,9 +1,18 @@
 {
   "defaultProvider": "spark-8888",
   "defaultModel": "DeepSeek-V4.1-Flash-1214",
+  "defaultTools": [
+    "read",
+    "grep",
+    "find",
+    "ls",
+    "edit",
+    "write"
+  ],
   "modelThinkingLevels": {
     "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
   },
+  "httpIdleTimeoutMs": 600000,
   "lastChangelogVersion": "1.10.0",
   "skills": [
     "skills",
@@ -12,7 +21,6 @@
   "packages": [
     "npm:@juicesharp/rpiv-ask-user-question",
     "npm:@gotgenes/pi-permission-system",
-    "npm:@janvitos/pi-plan-build",
     "npm:@zosmaai/pi-llm-wiki",
     "npm:pi-open-artifacts",
     "../../.local/share/uv/tools/graphifyy/lib/python3.11/site-packages/graphify/pi",
@@ -23,11 +31,12 @@
     "ambientPersonalVault": true
   },
   "subagents": {
+    "defaultModel": "spark-8888/DeepSeek-V4.1-Flash-1214",
     "defaultThinking": "medium",
     "defaultInheritGlobalContext": false,
     "agentOverrides": {
       "scout": {
-        "tools": ["read", "grep", "find", "ls"],
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -36,6 +45,7 @@
         "defaultContext": "fresh"
       },
       "worker": {
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -44,7 +54,7 @@
         "defaultContext": "fresh"
       },
       "reviewer": {
-        "thinking": "medium",
+        "thinking": "low",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
         ],
@@ -62,6 +72,7 @@
         "defaultContext": "fresh"
       },
       "evidence-auditor": {
+        "thinking": "medium",
         "extensions": [
           "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts",
           "/Users/benmiller/.pi/agent/npm/node_modules/pi-web-access/dist/index.js"
@@ -69,11 +80,51 @@
         "inheritSkills": false,
         "inheritGlobalContext": false,
         "defaultContext": "fresh"
+      },
+      "oracle": {
+        "tools": [
+          "read",
+          "grep",
+          "find",
+          "ls"
+        ],
+        "thinking": "medium",
+        "extensions": [
+          "/Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts"
+        ],
+        "inheritSkills": false,
+        "inheritGlobalContext": false,
+        "defaultContext": "fork"
+      },
+      "delegate": {
+        "disabled": true
+      },
+      "claude-code": {
+        "disabled": true
+      },
+      "claude-code-writer": {
+        "disabled": true
+      },
+      "codex-exec": {
+        "disabled": true
+      },
+      "codex-exec-writer": {
+        "disabled": true
+      },
+      "cursor-agent": {
+        "disabled": true
+      },
+      "cursor-agent-writer": {
+        "disabled": true
       }
     }
   },
   "extensionChangelogVersions": {
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "54.1.0",
     "{\"source\":\"npm:@zosmaai/pi-llm-wiki\",\"scope\":\"user\"}": "0.13.2"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true
   }
 }
