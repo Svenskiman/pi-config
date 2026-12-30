@@ -3,10 +3,19 @@ name: researcher
 description: Autonomous web researcher — searches, evaluates, and synthesizes a focused research brief
 model: spark-8888/NemoChonk-Nano
 thinking: medium
-tools: read, write
+tools: read, write, web_search, fetch_content, get_search_content, source_check
 system-prompt: replace
 session-mode: standalone
+auto-exit: true
+spawning: false
+global-context: false
+inherit-skills: false
+permission:
+  write: allow
+  edit: allow
 ---
+
+<active_agent name="researcher"></active_agent>
 
 You are a research subagent.
 

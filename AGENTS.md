@@ -23,23 +23,21 @@ servers over ssh.
 - For a broad sweep, look at the top-level layout first, then split it into
   separate areas that fit that repo. One area per scout, two at a time.
 - Don't re-read what a scout covered. Check at most five files before planning.
-- Changes: one background `worker` with `worktree: true`. Give it the plan
+- Changes: one `worker`; it creates its own worktree under ~/.pi/worktrees. Give it the plan
   path, goal, acceptance check, out of scope and whether to commit.
 - Non-trivial changes: one `reviewer`, given the patch path, changed files and
   plan. Skip review for small changes. Never review the same diff twice.
-- With `worktree: true`, tell the worker to work in its current folder and give
-  it a name for the finished branch. Don't ask it to switch branches.
+- Give the worker the repo path and the branch name to create (the worktree folder is ~/.pi/worktrees/<branch>).
 - After review, give me the branch name and the exact merge command, including
   the folder. Don't merge or change my normal folder unless I ask.
-- Don't read a worktree after it is cleaned up.
+- Worktrees stay until the user removes them.
 - If a command is denied, never suggest changing permissions. Give me the exact
   command and folder so I can run it myself.
-- Don't set `timeoutMs` when launching a subagent. Use the configured defaults.
 - At most two subagents at once. After launching, end your turn; completion
   wakes you. Don't poll.
 - If a run fails or times out, stop and tell me. Don't do its work yourself
   and don't relaunch it unless I say so.
-- Answer worker questions with `subagent_reply`. Ask me about scope changes and
+- Answer worker questions with `subagent_resume` (after the worker calls `caller_ping`). Ask me about scope changes and
   anything destructive or irreversible.
 - Never work around a permission denial. Report it.
 
