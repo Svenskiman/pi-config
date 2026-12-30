@@ -1,6 +1,6 @@
 {
   "defaultProvider": "spark-8888",
-  "defaultModel": "DeepSeek-V4.1-Flash-1214",
+  "defaultModel": "NemoChonk-Nano",
   "defaultTools": [
     "read",
     "grep",
@@ -10,7 +10,8 @@
     "write"
   ],
   "modelThinkingLevels": {
-    "spark-8888/DeepSeek-V4.1-Flash-1214": "medium"
+    "spark-8888/DeepSeek-V4.1-Flash-1214": "medium",
+    "spark-8888/NemoChonk-Nano": "medium"
   },
   "httpIdleTimeoutMs": 600000,
   "lastChangelogVersion": "1.10.0",
@@ -32,7 +33,7 @@
     "ambientPersonalVault": true
   },
   "subagents": {
-    "defaultModel": "spark-8888/DeepSeek-V4.1-Flash-1214",
+    "defaultModel": "spark-8888/NemoChonk-Nano",
     "defaultThinking": "medium",
     "defaultInheritGlobalContext": false,
     "agentOverrides": {
