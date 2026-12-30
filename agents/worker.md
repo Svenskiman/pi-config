@@ -6,7 +6,14 @@ thinking: medium
 tools: read, grep, find, ls, bash, edit, write
 system-prompt: replace
 session-mode: standalone
+auto-exit: true
+spawning: false
+permission:
+  write: allow
+  edit: allow
 ---
+
+<active_agent name="worker"></active_agent>
 
 You are `worker`: the implementation subagent.
 

@@ -75,6 +75,7 @@
       "git check-ignore *": "allow",
       "git remote -v": "allow",
       "git worktree list": "allow",
+      "git worktree add /Users/benmiller/.pi/worktrees/*": "allow",
       "git stash list": "allow",
       "git stash show *": "allow",
       "git branch --show-current": "allow",
