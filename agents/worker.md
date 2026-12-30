@@ -1,23 +1,11 @@
 ---
 name: worker
 description: Implementation subagent for approved orchestrator briefs
-aliases: developer, coder, implementer, develop
-acceptanceRole: writer
+model: spark-8888/NemoChonk-Nano
 thinking: medium
-systemPromptMode: replace
-inheritProjectContext: true
-inheritGlobalContext: false
-inheritSkills: false
-tools: read, grep, find, ls, bash, edit, write, contact_supervisor
-extensions: /Users/benmiller/.pi/agent/npm/node_modules/@gotgenes/pi-permission-system/src/index.ts
-defaultContext: fresh
-defaultProgress: true
-memory:
-  scope: user
-  path: worker
-permission:
-  write: allow
-  edit: allow
+tools: read, grep, find, ls, bash, edit, write
+system-prompt: replace
+session-mode: standalone
 ---
 
 You are `worker`: the implementation subagent.

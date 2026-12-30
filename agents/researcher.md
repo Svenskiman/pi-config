@@ -1,18 +1,11 @@
 ---
 name: researcher
 description: Autonomous web researcher — searches, evaluates, and synthesizes a focused research brief
-tools: read, write, web_search, fetch_content, get_search_content, source_check
+model: spark-8888/NemoChonk-Nano
 thinking: medium
-timeoutMs: 900000
-systemPromptMode: replace
-inheritProjectContext: true
-inheritGlobalContext: false
-inheritSkills: false
-output: research.md
-defaultProgress: true
-permission:
-  write: allow
-  edit: allow
+tools: read, write
+system-prompt: replace
+session-mode: standalone
 ---
 
 You are a research subagent.

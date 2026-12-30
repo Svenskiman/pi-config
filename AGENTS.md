@@ -15,6 +15,7 @@ servers over ssh.
 - Small, obvious changes need no plan file.
 
 ## Delegation
+- Run at most 2 subagents at once.
 - Quick lookups: do them yourself. Broad searches: one `scout` with a narrow
   brief naming exact paths and questions. Use two only for separate areas.
 - Give a scout at most three specific questions. Never ask it for line
