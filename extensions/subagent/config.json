@@ -4,7 +4,7 @@
   "timeoutMs": 1800000,
   "forkContext": {
     "mode": "pruned",
-    "model": "spark-8888/DeepSeek-V4.1-Flash-1214"
+    "model": "spark-8888/NemoChonk-Nano"
   },
   "worktreeBaseDir": "~/.pi/worktrees",
   "worktreeProvider": "native"
