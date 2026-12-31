@@ -115,6 +115,8 @@
       "git -C * diff*": "allow",
       "git -C * log*": "allow",
       "git merge --ff-only *": "allow",
+      "git -C * add *": "allow",
+      "git -C * commit -m *": "allow",
       "git config user.name": "allow",
       "bash -n*": "allow",
       "nix-instantiate --eval*": "allow",
