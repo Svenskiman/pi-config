@@ -1,7 +1,6 @@
 {
   "permission": {
     "*": "allow",
-    "subagent_wait": "deny",
     "write": {
       "*": "deny",
       "~/.pi/agent/plans/*": "allow"
