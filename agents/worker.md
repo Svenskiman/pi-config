@@ -13,6 +13,7 @@ inherit-skills: false
 permission:
   write: allow
   edit: allow
+  subagent_done: deny
 ---
 
 <active_agent name="worker"></active_agent>

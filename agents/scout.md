@@ -10,6 +10,8 @@ auto-exit: true
 spawning: false
 global-context: false
 inherit-skills: false
+permission:
+  subagent_done: deny
 ---
 
 <active_agent name="scout"></active_agent>
