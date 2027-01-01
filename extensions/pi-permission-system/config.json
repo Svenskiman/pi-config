@@ -172,7 +172,15 @@
       "~/.pi/agent/auth.json": "deny",
       "~/.claude/.credentials.json": "deny",
       "~/.hermes/.env": "deny",
-      "~/Passwords.kdbx": "deny"
+      "~/Passwords.kdbx": "deny",
+      "~/.git-credentials": "deny",
+      "~/.npmrc": "deny",
+      "~/.pypirc": "deny",
+      "~/.config/gcloud/*": "deny",
+      "~/.codex/auth.json": "deny",
+      "~/.claude.json": "deny",
+      "~/.zsh_history": "deny",
+      "~/.bash_history": "deny"
     },
     "path_write": {
       "~/.ssh/*": "deny",
