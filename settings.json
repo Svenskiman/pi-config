@@ -27,7 +27,7 @@
     "../../.local/share/uv/tools/graphifyy/lib/python3.11/site-packages/graphify/pi",
     "npm:pi-web-access@0.49.0",
     "npm:pi-claude-bridge@0.13.4",
-    "git:github.com/Svenskiman/pi-herdr-subagents",
+    "../../pi-herdr-subagents",
     "../../pi-permission-judge"
   ],
   "llm-wiki": {
