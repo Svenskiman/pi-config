@@ -1,7 +1,8 @@
 {
+  "promptTimeoutMs": 120000,
+  "authorizerChain": ["permission-judge"],
   "permission": {
     "*": "allow",
-    "subagent_wait": "deny",
     "write": {
       "*": "deny",
       "~/.pi/agent/plans/*": "allow"
@@ -25,6 +26,8 @@
       "find *": "allow",
       "head *": "allow",
       "which *": "allow",
+      "uniq *": "allow",
+      "command -v *": "allow",
       "date *": "allow",
       "tail *": "allow",
       "sort *": "allow",
@@ -75,6 +78,7 @@
       "git check-ignore *": "allow",
       "git remote -v": "allow",
       "git worktree list": "allow",
+      "git worktree add /Users/benmiller/.pi/worktrees/*": "allow",
       "git stash list": "allow",
       "git stash show *": "allow",
       "git branch --show-current": "allow",
@@ -112,6 +116,11 @@
       "git -C * status*": "allow",
       "git -C * branch --show-current": "allow",
       "git -C * branch --list *": "allow",
+      "git -C * diff*": "allow",
+      "git -C * log*": "allow",
+      "git merge --ff-only *": "allow",
+      "git -C * add *": "allow",
+      "git -C * commit -m *": "allow",
       "git config user.name": "allow",
       "bash -n*": "allow",
       "nix-instantiate --eval*": "allow",
@@ -148,7 +157,30 @@
       "~/.ssh/*.pub": "allow",
       "~/.ssh/config": "allow",
       "~/.ssh/known_hosts": "allow",
-      "~/.ssh/known_hosts.old": "allow"
+      "~/.ssh/known_hosts.old": "allow",
+      "~/.aws/*": "deny",
+      "~/.gnupg/*": "deny",
+      "~/.netrc": "deny",
+      "~/.kube/*": "deny",
+      "~/.docker/config.json": "deny",
+      "~/.config/gh/*": "deny",
+      "~/.config/op/*": "deny",
+      "~/Library/Keychains/*": "deny",
+      "~/Library/Application Support/Google/Chrome/*": "deny",
+      "~/Library/Application Support/BraveSoftware/*": "deny",
+      "~/Library/Application Support/Firefox/*": "deny",
+      "~/.pi/agent/auth.json": "deny",
+      "~/.claude/.credentials.json": "deny",
+      "~/.hermes/.env": "deny",
+      "~/Passwords.kdbx": "deny",
+      "~/.git-credentials": "deny",
+      "~/.npmrc": "deny",
+      "~/.pypirc": "deny",
+      "~/.config/gcloud/*": "deny",
+      "~/.codex/auth.json": "deny",
+      "~/.claude.json": "deny",
+      "~/.zsh_history": "deny",
+      "~/.bash_history": "deny"
     },
     "path_write": {
       "~/.ssh/*": "deny",
@@ -168,6 +200,7 @@
       "/private/tmp/*": "allow"
     },
     "external_directory_read": {
+      "*": "allow",
       "~/.pi/*": "allow",
       "~/.ssh": "allow",
       "~/.ssh/*": "allow",
@@ -190,7 +223,9 @@
       "~/.pi/agent/plans/*": "allow",
       "~/.config/nixconf": "allow",
       "~/.config/nixconf/*": "allow",
-      "~/.pi/agent/skills/*/scripts/*": "allow"
+      "~/.pi/agent/skills/*/scripts/*": "allow",
+      "~/pi-permission-judge": "allow",
+      "~/pi-permission-judge/*": "allow"
     }
   }
 }

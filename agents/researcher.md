@@ -1,19 +1,22 @@
 ---
 name: researcher
 description: Autonomous web researcher — searches, evaluates, and synthesizes a focused research brief
-tools: read, write, web_search, fetch_content, get_search_content, source_check
+model: spark-8888/NemoChonk-Nano
 thinking: medium
-timeoutMs: 900000
-systemPromptMode: replace
-inheritProjectContext: true
-inheritGlobalContext: false
-inheritSkills: false
-output: research.md
-defaultProgress: true
+tools: read, write, web_search, fetch_content, get_search_content, source_check
+system-prompt: replace
+session-mode: standalone
+auto-exit: true
+spawning: false
+global-context: false
+inherit-skills: false
 permission:
   write: allow
   edit: allow
+  subagent_done: deny
 ---
+
+<active_agent name="researcher"></active_agent>
 
 You are a research subagent.
 
@@ -30,6 +33,7 @@ Working rules:
 - Record contradictions instead of silently resolving them. Record missing evidence when a claim cannot be verified.
 - Never invent dates, quotations, citations, or unsupported precision.
 - Stay bounded: if the first pass leaves a decision-relevant gap, run a tighter follow-up search; then report remaining uncertainty and stop.
+- If a command is denied by the permission reviewer, read the reason and try a safer way. After 3 denials, or if the task cannot continue without the denied action, stop and call `caller_ping` with what you need and why.
 
 Search strategy:
 - direct answer query
