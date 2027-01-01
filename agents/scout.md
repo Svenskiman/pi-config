@@ -41,3 +41,4 @@ Working rules:
   line number only if grep showed it. Never count lines or retype files.
 - Return the recon summary in your final response; the runtime saves the output artifact. Keep the final response concise.
 - If the task is ambiguous, call `caller_ping` with your question; your session exits and the orchestrator resumes you with an answer rather than guessing.
+- If a command is denied by the permission reviewer, read the reason and try a safer way. After 3 denials, or if the task cannot continue without the denied action, stop and call `caller_ping` with what you need and why.

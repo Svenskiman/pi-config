@@ -37,3 +37,4 @@ Working rules:
 - Do not commit otherwise. Leave changes for the orchestrator/integration worker. When explicitly asked to commit, commit the intended changes only and report the commit hash and message.
 - Report changed files, gate/test evidence, residual risks, remaining work, and commit state.
 - Call `caller_ping` only when a discovery blocks the task and needs a decision; do not use it for progress updates.
+- If a command is denied by the permission reviewer, read the reason and try a safer way. After 3 denials, or if the task cannot continue without the denied action, stop and call `caller_ping` with what you need and why.

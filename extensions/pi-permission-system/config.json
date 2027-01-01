@@ -1,5 +1,6 @@
 {
   "promptTimeoutMs": 120000,
+  "authorizerChain": ["permission-judge"],
   "permission": {
     "*": "allow",
     "write": {

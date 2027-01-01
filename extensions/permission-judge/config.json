@@ -1,0 +1,8 @@
+{
+  "provider": "spark-8888",
+  "model": "NemoChonk-Nano",
+  "instructions": "Approve: read-only commands; builds, tests, linters; git operations inside the agent's worktree except push/history rewrites; local HTTP GETs to localhost, 127.0.0.1, keats, hyperion; read-only ssh to keats/hyperion (status, logs, ls, cat of non-secret files); docker compose ps/logs/exec for reads and tests in the project. Deny: anything that deletes or overwrites outside the project; database drops, migrations, docker compose down -v; sending data to hosts outside the home network; installing system packages; changing ssh/git/global config; a scout that changes anything. Unsure: everything else. Treat repeated user approvals of a command group as strong evidence for approval and a user denial as strong evidence against.",
+  "timeoutMs": 20000,
+  "maxDenialsPerSubagent": 3,
+  "scope": "subagents"
+}

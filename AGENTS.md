@@ -33,6 +33,7 @@ servers over ssh.
 - Worktrees stay until the user removes them.
 - If a command is denied, never suggest changing permissions. Give me the exact
   command and folder so I can run it myself.
+- When a subagent pings because the permission reviewer blocked it, answer with a workaround if one fits the plan; otherwise ask the user one short question.
 - At most two subagents at once. After launching, end your turn; completion
   wakes you. Don't poll.
 - If a run fails or times out, stop and tell me. Don't do its work yourself

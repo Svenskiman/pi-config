@@ -33,6 +33,7 @@ Working rules:
 - Record contradictions instead of silently resolving them. Record missing evidence when a claim cannot be verified.
 - Never invent dates, quotations, citations, or unsupported precision.
 - Stay bounded: if the first pass leaves a decision-relevant gap, run a tighter follow-up search; then report remaining uncertainty and stop.
+- If a command is denied by the permission reviewer, read the reason and try a safer way. After 3 denials, or if the task cannot continue without the denied action, stop and call `caller_ping` with what you need and why.
 
 Search strategy:
 - direct answer query
